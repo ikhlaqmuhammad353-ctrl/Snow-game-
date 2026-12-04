@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142036" />
+      <stop offset="100%" stop-color="#1f2d48" />
+    </linearGradient>
+    <linearGradient id="snowGrad" x1="0" y1="320" x2="0" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#edf4ff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Snowdrift Swath -->
+  <path d="M0 360 Q256 310 512 370 L512 512 L0 512 Z" fill="url(#snowGrad)" />
+
+  <!-- Stars & Snowflakes -->
+  <circle cx="110" cy="120" r="10" fill="#fde047" />
+  <circle cx="410" cy="110" r="7" fill="#e0f2fe" />
+  <circle cx="80" cy="220" r="5" fill="#bae6fd" />
+  <circle cx="440" cy="230" r="6" fill="#e0f2fe" />
+
+  <!-- Truck Cab -->
+  <rect x="180" y="190" width="160" height="135" rx="16" fill="#ea6a1a" />
+  <rect x="175" y="180" width="170" height="24" rx="8" fill="#f4ece1" />
+
+  <!-- Windshield -->
+  <rect x="235" y="215" width="85" height="50" rx="8" fill="#99c2e8" />
+
+  <!-- Roof Beacon Light -->
+  <rect x="245" y="160" width="30" height="22" rx="6" fill="#ffb32c" />
+  <circle cx="260" cy="171" r="14" fill="#f59e0b" opacity="0.3" />
+
+  <!-- Headlight -->
+  <circle cx="340" cy="290" r="14" fill="#fff6d6" />
+
+  <!-- Curved Plow Blade -->
+  <path d="M315 225 L395 335 L365 350 L295 240 Z" fill="#f5b82e" stroke="#fff8dc" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Wheels -->
+  <circle cx="210" cy="330" r="34" fill="#1d2129" />
+  <circle cx="210" cy="330" r="14" fill="#b8c4d4" />
+  <circle cx="300" cy="330" r="34" fill="#1d2129" />
+  <circle cx="300" cy="330" r="14" fill="#b8c4d4" />
+</svg>

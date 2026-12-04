@@ -1,0 +1,56 @@
+{
+  "id": "/",
+  "name": "Cozy Plow",
+  "short_name": "Cozy Plow",
+  "description": "A cozy 3D isometric snow-plowing game with winter maps, crazy power-ups, and combo streaks.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#162238",
+  "background_color": "#162238",
+  "categories": ["games", "arcade", "casual"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Career Waves",
+      "url": "/?mode=career",
+      "description": "Progressive snow-clearing waves and upgrades"
+    },
+    {
+      "name": "Zen Mode",
+      "url": "/?mode=zen",
+      "description": "Relaxing endless snow plowing"
+    },
+    {
+      "name": "60s Time Rush",
+      "url": "/?mode=rush",
+      "description": "High-octane 60-second snow sprint"
+    }
+  ]
+}
